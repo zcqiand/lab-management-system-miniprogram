@@ -1,13 +1,24 @@
 {
   "schema": 1,
   "project": "lab-management-system-miniprogram",
-  "current_task": "项目已初始化，等待第一个需求",
-  "done": ["脚手架生成，门禁全绿"],
-  "next": "跑 /req <需求原话> 落第一份需求文档，同时把 docs/functions/function-tree.md 填成真实功能清单",
-  "open_questions": [],
+  "current_task": "六语登录镜像波：六语内核 + 骨架首页语言选择器（2026-12-26）",
+  "done": [
+    "脚手架生成，门禁全绿",
+    "六语 i18n 内核落地 src/i18n/（messages 六语字典 + locale-store lab.locale 持久化/非法值自愈 + taro-locale-store 适配 + use-i18n + LanguagePicker 紧凑单行）",
+    "骨架首页挂语言选择器：保留产品名文案与 .index 结构，切换即时刷新并落 Taro storage；登录键已入字典待登录页复用",
+    "新增 14 个 vitest 用例（tests/i18n 9 + tests/pages/index-i18n 5）+ tests/react-dom-client.d.ts 最小类型声明（禁新增依赖）",
+    "门 L0-L5 全绿 exit 0（2026-12-26，含 L4.5 weapp 构建）；CHANGELOG 已记"
+  ],
+  "next": "残留 UI 栈同节奏（android / harmonyos / swift）；登录页落地时把 LanguagePicker 挂到登录页并翻译登录文案（键已备）",
+  "open_questions": [
+    "shared 级 i18n SSOT 抽公共包待人裁（当前各仓零依赖自持内核）",
+    "Phase 2 参考数据/码表 code→label 翻译（方案 A 延后）"
+  ],
   "dont": [
     "不要改 .harness/stack.json 让门变松",
-    "不要给 skip 的测试挂功能 ID"
+    "不要给 skip 的测试挂功能 ID",
+    "六语测试属工程设施不挂功能 ID（fn.ts 纪律）",
+    "禁止新增依赖（version-lock 钉死）"
   ],
-  "last_gate_passed_at": null
+  "last_gate_passed_at": "2026-12-26"
 }

@@ -1,0 +1,16 @@
+.language-picker {
+  margin-top: 24px;
+
+  .language-picker-row {
+    padding: 8px 0;
+  }
+
+  .language-picker-label {
+    display: block;
+    color: #888;
+    font-size: 24px;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+}
